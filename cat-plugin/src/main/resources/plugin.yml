@@ -1,0 +1,29 @@
+name: CatPlugin
+version: ${project.version}
+main: dev.cat.plugin.CatPlugin
+api-version: '1.21'
+author: Sixbell Studios
+description: Lets players with the Cat mod see how you sit, lay and pose. Custom poses included.
+commands:
+  sit:
+    description: Sit down (optionally in a chosen pose)
+    usage: /sit [pose]
+  lay:
+    description: Lay down
+    usage: /lay
+  stand:
+    description: Stand up
+    usage: /stand
+  pose:
+    description: Pick a pose, list poses, or reload the config
+    usage: /pose <name|list|reload>
+permissions:
+  cat.use:
+    description: Use /sit, /lay, /stand and /pose
+    default: true
+  cat.custom:
+    description: Share your own custom poses (made in the mod) with other players
+    default: true
+  cat.admin:
+    description: Reload the plugin config
+    default: op

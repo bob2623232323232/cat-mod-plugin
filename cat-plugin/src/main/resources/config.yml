@@ -1,0 +1,76 @@
+# CatPlugin config.
+# Players with the Cat mod see everyone's poses. Players without it see a normal seat (if real-seat is on).
+
+# Put players on an invisible seat when they sit, so players WITHOUT the mod also see them sitting.
+real-seat: true
+# Height of the seat compared to the player's feet. Raise it if players sink into the floor, lower it if they float.
+seat-y-offset: -0.025
+
+# Let players share poses they made themselves in the mod (config/cat-poses.json).
+allow-client-poses: true
+
+# A player who walks this far from where they started posing stops posing (blocks).
+stand-up-distance: 0.8
+
+# The pose /sit uses when no name is given.
+default-sit: sit
+
+# Poses. Angles are degrees [x, y, z]; leave a part out to leave it alone.
+#   y:        lowers the model in pixels (16 = one block). Ignored while the player is on a real seat.
+#   lay:      true = lie flat
+#   permission: optional, only players with this permission can use the pose
+# Add your own below, then run /pose reload. Everyone with the mod receives new poses when they join.
+poses:
+  sit:
+    name: Sit
+    y: 10
+    body: [28.6, 0, 0]
+    right-arm: [-36, 0, 0]
+    left-arm: [-36, 0, 0]
+    right-leg: [-81, 18, 4.5]
+    left-leg: [-81, -18, -4.5]
+  lay:
+    name: Lay down
+    lay: true
+  cross:
+    name: Cross-legged
+    y: 10
+    right-arm: [-25, 15, 5]
+    left-arm: [-25, -15, -5]
+    right-leg: [-80, 58, 0]
+    left-leg: [-80, -58, 0]
+  knees:
+    name: Hug knees
+    y: 10
+    head: [12, 0, 0]
+    body: [8, 0, 0]
+    right-arm: [-85, -25, 0]
+    left-arm: [-85, 25, 0]
+    right-leg: [-90, 8, 0]
+    left-leg: [-90, -8, 0]
+  relax:
+    name: Lean back
+    y: 10
+    head: [-8, 0, 0]
+    body: [-14, 0, 0]
+    right-arm: [15, 0, 40]
+    left-arm: [15, 0, -40]
+    right-leg: [-70, 22, 0]
+    left-leg: [-70, -22, 0]
+  # example of a custom pose only VIPs can use
+  # throne:
+  #   name: Throne
+  #   permission: group.vip
+  #   y: 10
+  #   right-arm: [-10, 0, 25]
+  #   left-arm: [-10, 0, -25]
+  #   right-leg: [-85, 30, 0]
+  #   left-leg: [-85, -30, 0]
+
+messages:
+  no-pose: "&cNo pose called &f{pose}&c. Try /pose list"
+  no-permission: "&cYou can't use that pose."
+  list: "&7Poses: &f{poses}"
+  reloaded: "&aCatPlugin reloaded."
+  players-only: "Only players can do that."
+  lay-hint: "&7Players with the Cat mod can see you lying down."

@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "package": "dev.cat.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PlayerPoseMixin",
+    "RenderStateMixin",
+    "HumanoidModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

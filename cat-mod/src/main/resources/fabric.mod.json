@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "cat",
+  "version": "${version}",
+  "name": "Cat",
+  "description": "Pick friends from your list. When one of them says sit, lay down, jump... in chat, you do it.",
+  "authors": [ "Sixbell Studios" ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [ "dev.cat.ObeyClient" ]
+  },
+  "mixins": [ "cat.mixins.json" ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "icon": "assets/cat/icon.png"
+}
